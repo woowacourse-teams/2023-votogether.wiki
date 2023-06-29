@@ -4,7 +4,7 @@
 https://excalidraw.com/#room=2e1bff59a824b103ef91,JHCJgB7F6_ylq-V8XnERhg
 ### [Figma 보러가기](https://www.figma.com/file/711WSwOdEX8Ss5uTX2IkCf/%EB%B3%B4%ED%88%AC%EA%B2%8C%EB%8D%94?type=design&node-id=2-681&mode=design&t=em7q1VXUiz8CJAF5-0)
 
-## 팀 Votogeher 소개
+## 팀 Votogether 소개
 * 프론트엔드 
 <table>
   <tr>
