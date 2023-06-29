@@ -1,6 +1,7 @@
 # ✅누구나 심심할 때 한 표, VoTogether(보투게더)
 
-# 팀 Votogeher 소개 
+# 팀 Votogeher 소개
+* 프론트엔드 
 <table>
   <tr>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/113416448?v=4" width="100px;" alt=""/><br /><sub><b>수아</b></sub></a><br /></td>
@@ -8,7 +9,7 @@
     <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u//81199414?v=4" width="100px;" alt=""/><br /><sub><b>제로</b></sub></a><br /></td>
 </tr>
 </table>
-
+* 백엔드
 <table>
   <tr>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/78212016?v=4" width="100px;" alt=""/><br /><sub><b>다즐</b></sub></a><br /></td>
