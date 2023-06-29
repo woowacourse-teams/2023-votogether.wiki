@@ -7,7 +7,7 @@ https://excalidraw.com/#room=2e1bff59a824b103ef91,JHCJgB7F6_ylq-V8XnERhg
 ## 🚀서비스 주요 기능 
 https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a41294924fd7a5f9022449f4eb46
  
-## 👨‍💻팀 Votogether 소개
+## 👨‍💻팀 VoTogether 소개
 * 프론트엔드 
 <table>
   <tr>
