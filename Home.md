@@ -12,8 +12,7 @@
 <table>
   <tr>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/33623078?v=4?s=100" width="100px;" alt=""/><br /><sub><b>다즐</b></sub></a><br /></td>
-    <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/33623078?v=4?s=100" width="100px;" alt=""/><br /><sub><b>져문</b></sub></a><br /></td>
-    <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/33623078?v=4?s=100" width="100px;" alt=""/><br /><sub><b>노아</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/51906604?v=4" width="100px;" alt=""/><br /><sub><b>저문</b></sub></a><br /></td>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/33623078?v=4?s=100" width="100px;" alt=""/><br /><sub><b>아벨</b></sub></a><br /></td>
     <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/33623078?v=4?s=100" width="100px;" alt=""/><br /><sub><b>루쿠</b></sub></a><br /></td>
 </tr>
