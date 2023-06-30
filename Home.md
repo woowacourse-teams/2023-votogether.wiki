@@ -1,13 +1,15 @@
-# ✅누구나 심심할 때 한 표, VoTogether(보투게더)
+# ✅ 누구나 심심할 때 한 표, VoTogether(보투게더)
 
-## ✨프로젝트 플로우
+## ✨ 프로젝트 플로우
 https://excalidraw.com/#room=2e1bff59a824b103ef91,JHCJgB7F6_ylq-V8XnERhg
-### [Figma 보러가기](https://www.figma.com/file/711WSwOdEX8Ss5uTX2IkCf/%EB%B3%B4%ED%88%AC%EA%B2%8C%EB%8D%94?type=design&node-id=2-681&mode=design&t=em7q1VXUiz8CJAF5-0)
 
-## 🚀서비스 주요 기능 
+## 🎨 Figma
+https://www.figma.com/file/711WSwOdEX8Ss5uTX2IkCf/%EB%B3%B4%ED%88%AC%EA%B2%8C%EB%8D%94?type=design&node-id=2-681&mode=design&t=em7q1VXUiz8CJAF5-0
+
+## 🚀 서비스 주요 기능 
 https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a41294924fd7a5f9022449f4eb46
  
-## 👨‍💻팀 VoTogether 소개
+## 🧑🏻‍💻 팀 VoTogether 소개
 
 <img width="500" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
 
