@@ -27,7 +27,7 @@ https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a4129492
 </tr>
 </table>
 
-# 팀 Votogether에서 일 더 잘하는 방법
+# 팀 VoTogether에서 프로젝트를 더 잘하는 방법
 1. 논란은 다수결로 해결한다.
 2. 공유는 생명
     - 데일리미팅/회의 관련 내용
