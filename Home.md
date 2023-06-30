@@ -8,7 +8,10 @@ https://excalidraw.com/#room=2e1bff59a824b103ef91,JHCJgB7F6_ylq-V8XnERhg
 https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a41294924fd7a5f9022449f4eb46
  
 ## 👨‍💻팀 VoTogether 소개
-* 프론트엔드 
+
+<img width="719" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
+
+### 프론트엔드 
 <table>
   <tr>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/113416448?v=4" width="100px;" alt=""/><br /><sub><b>수아</b></sub></a><br /></td>
@@ -17,7 +20,7 @@ https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a4129492
 </tr>
 </table>
 
-* 백엔드
+### 백엔드
 <table>
   <tr>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/78212016?v=4" width="100px;" alt=""/><br /><sub><b>다즐</b></sub></a><br /></td>
@@ -26,5 +29,3 @@ https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a4129492
     <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/103165859?v=4" width="100px;" alt=""/><br /><sub><b>루쿠</b></sub></a><br /></td>
 </tr>
 </table>
-
-<img width="719" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
