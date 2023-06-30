@@ -9,7 +9,7 @@ https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a4129492
  
 ## 👨‍💻팀 VoTogether 소개
 
-<img width="719" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
+<img width="500" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
 
 ### 프론트엔드 
 <table>
