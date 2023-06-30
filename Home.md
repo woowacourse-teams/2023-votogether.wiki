@@ -26,3 +26,15 @@ https://www.notion.so/votogether/89723e546e5948e280d6a8d2c9081545?v=1b29a4129492
     <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/103165859?v=4" width="100px;" alt=""/><br /><sub><b>루쿠</b></sub></a><br /></td>
 </tr>
 </table>
+
+# 팀 Votogether에서 일 더 잘하는 방법
+1. 논란은 다수결로 해결한다.
+2. 공유는 생명
+    - 데일리미팅/회의 관련 내용
+    - 사전 고지는 구체적으로~
+3. 눈치 보지 말고 휴식
+4. 바른 자세에 바른 정신이 깃든다
+5. 갈등은 음료로 푼다
+6. 잡담과 오락도 경쟁력이다
+7. 텐투씩스. 
+8. 당근과 채찍을 생활화하자!
