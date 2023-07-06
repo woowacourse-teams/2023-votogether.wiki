@@ -1,11 +1,8 @@
-# 🧑🏻‍💻 팀 VoTogether 소개
+# 🧑🏻‍💻 팀 VoTogether
 ### 👉 핵심가치
-* 소통 
-* 근거
-* 유연함
+* 소통, 근거, 유연함
 
-### 👉 그라운드 룰
-<img width="500" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
+<br>
 
 ### 👉 팀원 소개 
 * 프론트 엔드
@@ -26,6 +23,13 @@
        <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/103165859?v=4" width="100px;" alt=""/><br /><sub><b>루쿠</b></sub></a><br /></td>
      </tr>
    </table>
+
+<br>
+
+### 👉 그라운드 룰
+<img width="500" alt="스크린샷 2023-06-30 오후 2 43 21" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/66d42e28-8f3f-406f-893b-2b5376d426c9">
+
+<br>
 
 
 
