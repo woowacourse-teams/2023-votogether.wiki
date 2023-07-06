@@ -5,7 +5,7 @@
 <br>
 
 ### 👉 팀원 소개 
-* 프론트 엔드
+* 프론트엔드
     <table>
       <tr>
      <td align="center"><a href="https://github.com/inyeong-kang"><img src="https://avatars.githubusercontent.com/u/113416448?v=4" width="100px;" alt=""/><br /><sub><b>수아</b></sub></a><br /></td>
