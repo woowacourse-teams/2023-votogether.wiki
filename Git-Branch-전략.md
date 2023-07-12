@@ -1,14 +1,13 @@
 ## Git Branch 전략
 
+![image](https://github.com/woowacourse-teams/2023-votogether/assets/80146176/2b02d0d0-8129-43fc-bc49-c29071929f10)
+
 |브랜치|역할|규칙|
 |---|---|---|
 |`main`|배포 브랜치|단일 브랜치. 배포되어 있다. 삭제하지 않는다.|
 |`hotfix`|버그, 에러 수정 브랜치|main 브랜치에서 만든다. main브랜치와 dev브랜치에 머지하면 삭제한다.|
 |`dev`|개발 브랜치|신규 기능 브랜치의 시작점이자 합류점, 기능 개발의 총합이다. 삭제하지 않는다.|
 |`feat`|신규 기능 브랜치|feat/{이슈번호} 명칭을 준수한다. dev에 merge된 feat 브랜치는 삭제한다.|
-
-![image](https://github.com/woowacourse-teams/2023-votogether/assets/80146176/2b02d0d0-8129-43fc-bc49-c29071929f10)
-
 
 ## 상황별 브랜치 관리
 
