@@ -7,6 +7,9 @@
 |`dev`|개발 브랜치|신규 기능 브랜치의 시작점이자 합류점, 기능 개발의 총합이다. 삭제하지 않는다.|
 |`feat`|신규 기능 브랜치|feat/{이슈번호} 명칭을 준수한다. dev에 merge된 feat 브랜치는 삭제한다.|
 
+![image](https://github.com/woowacourse-teams/2023-votogether/assets/80146176/2b02d0d0-8129-43fc-bc49-c29071929f10)
+
+
 ## 상황별 브랜치 관리
 
 |상황|브랜치|
