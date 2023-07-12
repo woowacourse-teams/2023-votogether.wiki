@@ -25,3 +25,12 @@ dev와 독립적으로 발생한 문제를 main에서 처리하기 위해 hotfix
 2. hotfix 브랜치에서 작업이 끝나면 hotfix 브랜치를 최신 dev와 main에 각각 merge합니다.
   - dev: hotfix 브랜치에서 bug fix 등 수정사항들이 dev에도 반영되어야 하기 때문
   - main: 버그가 수정된 새 version을 release 하기 위해
+
+## 커밋 메시지
+
+|상황|브랜치|
+|---|---|
+|운영|`main`|
+|베타|`dev`|
+|핫픽스 대응|`hotfix`|
+|롤백 대응|`hotfix`|
