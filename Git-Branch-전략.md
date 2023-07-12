@@ -1,6 +1,7 @@
 ## Git Branch 전략
 
-![image](https://github.com/woowacourse-teams/2023-votogether/assets/80146176/2b02d0d0-8129-43fc-bc49-c29071929f10)
+![image](https://github.com/woowacourse-teams/2023-votogether/assets/80146176/9aa7738f-1832-4f78-811d-ed2bde326ef8)
+
 
 |브랜치|역할|규칙|
 |---|---|---|
