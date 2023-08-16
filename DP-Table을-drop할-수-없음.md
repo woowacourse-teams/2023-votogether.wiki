@@ -1,0 +1,1 @@
+![image](https://github.com/woowacourse-teams/2023-votogether/assets/51906604/5897d85b-b864-47a5-84ad-0a5565b051ef)
