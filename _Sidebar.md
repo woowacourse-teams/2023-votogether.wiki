@@ -2,7 +2,7 @@
 
 ## Votogether
 - [👨‍👨‍👦‍👦 팀 소개 및 그라운드 규칙](https://github.com/woowacourse-teams/2023-votogether/wiki/Team:-VoTogether)
-- [📃 핵심 가치 및 기능 명세서](https://github.com/woowacourse-teams/2023-votogether/wiki/%E2%9C%A8%ED%95%B5%EC%8B%AC-%EA%B0%80%EC%B9%98-%EB%B0%8F-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
+- [📃 기능 명세](https://github.com/woowacourse-teams/2023-votogether/wiki/%E2%9C%A8%ED%95%B5%EC%8B%AC-%EA%B0%80%EC%B9%98-%EB%B0%8F-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
 - [🚀 깃 브랜칭 전략](https://github.com/woowacourse-teams/2023-votogether/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 
 
