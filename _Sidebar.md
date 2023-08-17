@@ -9,6 +9,7 @@
 ## 프론트
 - [🎱 기술 스택](https://github.com/woowacourse-teams/2023-votogether/wiki/Frontend-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [🔰 코드 컨벤션](https://github.com/woowacourse-teams/2023-votogether/wiki/Frontend-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🧅 서비스 타겟 환경 및 브라우저 범위](https://github.com/woowacourse-teams/2023-votogether/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%83%80%EA%B2%9F-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EB%B2%94%EC%9C%84)
 - [📚 스토리북 링크](https://github.com/woowacourse-teams/2023-votogether/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81)
 
 ## 백엔드
