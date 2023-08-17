@@ -1,5 +1,7 @@
 # 기술 스택
 
+![image](https://github.com/woowacourse-teams/2023-votogether/assets/78212016/f76c2fb6-2129-485a-84f1-17c5c72881e3)
+
 ### Backend
 
 - Java 17
