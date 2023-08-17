@@ -332,6 +332,3 @@ nginx는 Apache에 비해 다양한 모듈이 없다는 단점이 있지만 모�
 - [Nginx 사용하는 이유](https://velog.io/@davidko/Nginx%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 
 
-
-
-
