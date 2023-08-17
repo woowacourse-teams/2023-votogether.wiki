@@ -1,7 +1,7 @@
 ## 기술 스택
 ### Backend
-- Spring Boot 3.1.1
 - Java 17
+- Spring Boot 3.1.1
 - Swagger
 - Lombok
 - Spring Data JPA
@@ -15,7 +15,7 @@
 - Docker
 - Nginx
 --- 
-## Java 17 & Spring 3.1.1
+## 📄 Java 17 & Spring 3.1.1
 스프링 부트 3.x 버전부터는 Java17을 기반으로 작성된 프레임워크입니다. Java 17은 record, instanceOf, multiline 문자열 등 새로운 기능이 포함된 최신 LTS 버전이기 때문에 해당 기능들을 기본으로 가져갈 수 있다는 장점이 존재합니다.
 
 ### Spring AOT
@@ -47,7 +47,7 @@
 - https://velog.io/@jmjmjmz732002/Springboot-Spring-Boot-3.0-%EB%B2%84%EC%A0%84-%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0
 
 ---
-## Swagger
+## 📄 Swagger
 
 `Swagger`는 API를 문서화하고 테스트할 수 있는 오픈 소스 프레임워크입니다. 테스트를 기반으로 문서화를 진행하는 `Spring REST Docs`와 달리 어노테이션을 통해 간편하게 API 문서를 자동으로 만들 수 있습니다. 또한 자체적으로 사용자 친화적인 UI도 제공해 주고 있으므로 문서를 쉽게 읽고 테스트할 수 있습니다.
 
