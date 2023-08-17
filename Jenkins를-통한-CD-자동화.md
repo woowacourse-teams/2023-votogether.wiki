@@ -1,0 +1,1 @@
+<img width="1420" alt="스크린샷 2023-08-17 오후 7 15 08" src="https://github.com/woowacourse-teams/2023-votogether/assets/78212016/7fc562f7-61b8-4d08-8349-e0e6ba65e3c0">
