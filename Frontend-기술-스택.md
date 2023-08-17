@@ -1,4 +1,7 @@
 # 프론트
+
+![image (1)](https://github.com/woowacourse-teams/2023-votogether/assets/78212016/86139696-b756-4a79-a8f0-d86d4d860246)
+
 ## 현재 도입한 기술
 
 - react
