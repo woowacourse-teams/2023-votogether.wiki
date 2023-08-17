@@ -19,6 +19,11 @@
 - Docker
 - Nginx
 
+
+
+
+
+
 # 📄 Java 17 & Spring 3.1.1
 
 스프링 부트 3.x 버전부터는 Java17을 기반으로 작성된 프레임워크입니다. Java 17은 record, instanceOf, multiline 문자열 등 새로운 기능이 포함된 최신 LTS 버전이기 때문에 해당 기능들을 기본으로 가져갈 수 있다는 장점이 존재합니다.
