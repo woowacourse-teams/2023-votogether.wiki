@@ -9,6 +9,7 @@
 ## 프론트
 - [🎱 기술 스택](https://github.com/woowacourse-teams/2023-votogether/wiki/Frontend-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [🔰 코드 컨벤션](https://github.com/woowacourse-teams/2023-votogether/wiki/Frontend-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📚 스토리북 링크](https://github.com/woowacourse-teams/2023-votogether/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81)
 
 ## 백엔드
 - [🎱 기술 스택](https://github.com/woowacourse-teams/2023-votogether/wiki/Backend-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
